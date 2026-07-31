@@ -1,7 +1,5 @@
 # Karpathy Context Graph
 
-**He disagrees with himself. The graph has receipts.**
-
 Years of Andrej Karpathy's talks, read frame by frame and connected into one
 knowledge graph. Every claim is dated, and every answer is backed by the exact
 clip where he said it.
